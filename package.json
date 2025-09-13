@@ -12,18 +12,38 @@
     "start": "concurrently npm:start:*"
   },
   "dependencies": {
-    "@vendure/admin-ui-plugin": "3.4.0",
     "@vendure/asset-server-plugin": "3.4.0",
-    "@vendure/core": "3.4.0",
+    "@vendure/core": "^3.4.2",
     "@vendure/email-plugin": "3.4.0",
     "@vendure/graphiql-plugin": "3.4.0",
     "dotenv": "17.2.1",
     "node-fetch": "^2.7.0",
+    "patch-package": "^8.0.0",
     "pg": "8.16.3"
   },
   "devDependencies": {
+    "@angular-devkit/build-angular": "19.2.5",
+    "@angular-devkit/core": "19.2.5",
+    "@angular-devkit/schematics": "19.2.5",
+    "@angular/animations": "19.2.15",
+    "@angular/cdk": "19.2.19",
+    "@angular/cli": "19.2.5",
+    "@angular/common": "19.2.15",
+    "@angular/compiler": "19.2.15",
+    "@angular/compiler-cli": "19.2.15",
+    "@angular/core": "19.2.15",
+    "@angular/forms": "19.2.15",
+    "@angular/platform-browser": "19.2.15",
+    "@angular/platform-browser-dynamic": "19.2.15",
+    "@angular/router": "19.2.15",
+    "@vendure/admin-ui-plugin": "^3.4.1",
     "@vendure/cli": "3.4.0",
+    "@vendure/common": "^3.4.2",
+    "@vendure/ui-devkit": "^3.4.2",
     "concurrently": "9.2.0",
+    "rxjs": "^7.8.2",
+    "tslib": "^2.8.1",
+    "typeorm": "^0.3.26",
     "typescript": "5.8.2"
   }
 }

@@ -146,7 +146,8 @@ export const config: VendureConfig = {
                                 rename: 'images'
                             }
                         ]
-                    }
+                    },
+                    TenantPlugin.ui,
                 ],
                 devMode: true,
             }),

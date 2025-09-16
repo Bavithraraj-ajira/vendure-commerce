@@ -1,9 +1,10 @@
-import { PluginCommonModule, VendurePlugin, Type } from '@vendure/core';
-import { TenantResolver } from './tenant.resolver';
-import { TenantService } from './tenant.service';
+import { VendurePlugin, PluginCommonModule } from '@vendure/core';
 import { Tenant } from './tenant.entity';
+import { TenantService } from './tenant.service';
+import { TenantResolver } from './tenant.resolver';
 import { tenantAdminSchema } from './tenant.graphql';
-
+import { AdminUiExtension } from '@vendure/ui-devkit/compiler';
+import * as path from 'path';
 
 @VendurePlugin({
   imports: [PluginCommonModule],
@@ -14,4 +15,16 @@ import { tenantAdminSchema } from './tenant.graphql';
     resolvers: [TenantResolver],
   },
 })
-export class TenantPlugin {}
+export class TenantPlugin {
+ static ui: AdminUiExtension = {
+    id: 'tenant-ui',
+    extensionPath: path.join(__dirname, 'ui'),
+    routes: [
+      {
+        route: 'tenants',
+        filePath: 'routes.ts',
+      },
+    ],
+    providers: ['providers.ts'],
+  }
+}
